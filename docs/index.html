@@ -1,0 +1,499 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tainá Moreira Carneiro | Portfólio</title>
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+
+        /* ==========================================
+           PALETA E CONFIGURAÇÕES GERAIS
+        ========================================== */
+
+        :root{
+            --rosa-claro:#F9DCE6;
+            --rosa:#F3B8CC;
+            --amarelo-claro:#FFF4C9;
+            --texto:#2E2E2E;
+            --branco:#FFFFFF;
+        }
+
+        html{
+            scroll-behavior:smooth;
+        }
+
+        body{
+            background:#fafafa;
+            color:var(--texto);
+            font-family:"Courier New", Courier, monospace;
+        }
+
+        h1,h2,h3,h4,h5{
+            font-family:'Cormorant Garamond', serif;
+        }
+
+        section{
+            padding:90px 0;
+        }
+
+        /* ==========================================
+           NAVBAR
+        ========================================== */
+
+        .navbar{
+            background:rgba(255,255,255,0.95);
+            backdrop-filter:blur(10px);
+        }
+
+        .navbar-brand{
+            font-family:'Cormorant Garamond', serif;
+            font-size:1.8rem;
+            font-weight:700;
+        }
+
+        .nav-link{
+            font-weight:600;
+        }
+
+        /* ==========================================
+           HERO
+        ========================================== */
+
+        .hero{
+            min-height:100vh;
+            display:flex;
+            align-items:center;
+            background:
+                linear-gradient(
+                    135deg,
+                    var(--rosa-claro),
+                    var(--amarelo-claro)
+                );
+        }
+
+        .hero h1{
+            font-size:4rem;
+            font-weight:700;
+        }
+
+        .hero p{
+            font-size:1.15rem;
+            max-width:700px;
+            margin:auto;
+        }
+
+        .hero-photo{
+            width:280px;
+            height:350px;
+            object-fit:cover;
+            border-radius:20px;
+            border:5px solid white;
+            box-shadow:0 15px 35px rgba(0,0,0,0.15);
+        }
+
+        .btn-custom{
+            background:var(--rosa);
+            border:none;
+            color:#333;
+            font-weight:bold;
+        }
+
+        .btn-custom:hover{
+            background:#efabc1;
+        }
+
+        /* ==========================================
+           SOBRE MIM
+        ========================================== */
+
+        .sobre{
+            background:white;
+        }
+
+        .sobre-box{
+            background:#fff;
+            border-radius:20px;
+            padding:40px;
+            box-shadow:0 10px 30px rgba(0,0,0,0.08);
+        }
+
+        /* ==========================================
+           PROJETOS
+        ========================================== */
+
+        .projetos{
+            background:#fffafc;
+        }
+
+        .card{
+            border:none;
+            border-radius:20px;
+            overflow:hidden;
+            transition:0.4s;
+            height:100%;
+            box-shadow:0 8px 25px rgba(0,0,0,0.08);
+        }
+
+        .card:hover{
+            transform:translateY(-10px);
+        }
+
+        .card-img-top{
+            height:250px;
+            object-fit:cover;
+        }
+
+        .badge-custom{
+            background:var(--amarelo-claro);
+            color:#333;
+        }
+
+        /* ==========================================
+           CONTATO
+        ========================================== */
+
+        .contato{
+            background:linear-gradient(
+                135deg,
+                var(--amarelo-claro),
+                var(--rosa-claro)
+            );
+        }
+
+        .contact-card{
+            background:white;
+            padding:40px;
+            border-radius:20px;
+            box-shadow:0 10px 30px rgba(0,0,0,0.08);
+        }
+
+        /* ==========================================
+           FOOTER
+        ========================================== */
+
+        footer{
+            background:white;
+            padding:30px;
+            text-align:center;
+        }
+
+        /* ==========================================
+           ANIMAÇÕES
+        ========================================== */
+
+        .fade-up{
+            animation:fadeUp 1s ease forwards;
+        }
+
+        @keyframes fadeUp{
+            from{
+                opacity:0;
+                transform:translateY(30px);
+            }
+            to{
+                opacity:1;
+                transform:translateY(0);
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav class="navbar navbar-expand-lg fixed-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand" href="#">Tainá Moreira Carneiro</a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#sobre">Sobre</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#projetos">Projetos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contato">Contato</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+
+    <section class="hero text-center">
+        <div class="container fade-up">
+
+            <h1>Tainá Moreira Carneiro</h1>
+
+            <div class="my-4">
+                <img
+                    src="fotoeu.jpeg"
+                    alt="Tainá Moreira Carneiro"
+                    class="hero-photo"
+                >
+            </div>
+
+            <h4 class="mb-4">
+                Estudante de Cinema e Audiovisual na ESPM
+            </h4>
+
+            <p class="mb-4">
+                Estudante de Cinema e Audiovisual na ESPM,
+                com trajetória artística construída entre a música,
+                a dança e o audiovisual. Busco transformar experiências
+                e emoções em produções cinematográficas autorais,
+                com o objetivo de construir carreira como diretora de cinema.
+            </p>
+
+            <a href="#projetos" class="btn btn-custom btn-lg">
+                Ver Projetos
+            </a>
+
+        </div>
+    </section>
+
+    <!-- SOBRE -->
+
+    <section id="sobre" class="sobre">
+        <div class="container">
+
+            <div class="sobre-box fade-up">
+
+                <h2 class="text-center mb-4">
+                    Sobre Mim
+                </h2>
+
+                <p>
+                    Sou estudante de Cinema e Audiovisual na ESPM,
+                    apaixonada por narrativa, direção e criação visual.
+                </p>
+
+                <p>
+                    Minha formação artística começou muito antes do cinema.
+                    Sou bailarina há 12 anos e formada em Piano Técnico pelo MEC,
+                    experiências que desenvolveram minha sensibilidade estética,
+                    disciplina criativa e compreensão da linguagem artística.
+                </p>
+
+                <p>
+                    Hoje, direciono essa bagagem para o audiovisual,
+                    buscando criar obras autorais que explorem emoções,
+                    identidade e percepção através da imagem em movimento.
+                </p>
+
+                <div class="mt-4">
+
+                    <span class="badge badge-custom p-2 me-2">
+                        Cinema
+                    </span>
+
+                    <span class="badge badge-custom p-2 me-2">
+                        Direção
+                    </span>
+
+                    <span class="badge badge-custom p-2 me-2">
+                        Audiovisual
+                    </span>
+
+                    <span class="badge badge-custom p-2">
+                        Performance
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- PROJETOS -->
+
+    <section id="projetos" class="projetos">
+
+        <div class="container">
+
+            <h2 class="text-center mb-5">
+                Projetos
+            </h2>
+
+            <div class="row g-4">
+
+                <!-- PROJETO 1 -->
+
+                <div class="col-md-4 col-sm-6">
+
+                    <div class="card">
+
+                        <img
+                            src="fotocurta.jpeg"
+                            class="card-img-top"
+                            alt="A Segunda Alma"
+                        >
+
+                        <div class="card-body">
+
+                            <span class="badge bg-secondary mb-2">
+                                Curta-metragem
+                            </span>
+
+                            <h4>
+                                A Segunda Alma
+                            </h4>
+
+                            <p>
+                                Curta-metragem, 2026.
+                                Jacobina conta sua trajetória como
+                                Influencer Digital e como isso se tornou
+                                sua segunda alma.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- PROJETO 2 -->
+
+                <div class="col-md-4 col-sm-6">
+
+                    <div class="card">
+
+                        <img
+                            src="fotovideoclipe.jpeg"
+                            class="card-img-top"
+                            alt="It's a Girl Party"
+                        >
+
+                        <div class="card-body">
+
+                            <span class="badge bg-secondary mb-2">
+                                Videoclipe
+                            </span>
+
+                            <h4>
+                                It's a Girl Party
+                            </h4>
+
+                            <p>
+                                Videoclipe, 2026.
+                                Quatro amigas resolvem se reunir
+                                para uma festa do pijama com muita
+                                música, dança, comida e diversão.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- PROJETO 3 -->
+
+                <div class="col-md-4 col-sm-6">
+
+                    <div class="card">
+
+                        <img
+                            src="fotovideoarte.jpeg"
+                            class="card-img-top"
+                            alt="A natureza nos observa?"
+                        >
+
+                        <div class="card-body">
+
+                            <span class="badge bg-secondary mb-2">
+                                Videoarte
+                            </span>
+
+                            <h4>
+                                A natureza nos observa?
+                            </h4>
+
+                            <p>
+                                Videoarte, 2026.
+                                A obra reflete nossos olhares
+                                para a natureza e como ela também
+                                nos observa.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- CONTATO -->
+
+    <section id="contato" class="contato">
+
+        <div class="container">
+
+            <div class="contact-card text-center fade-up">
+
+                <h2 class="mb-4">
+                    Contato
+                </h2>
+
+                <p>
+                    Vamos conversar sobre cinema,
+                    audiovisual e projetos criativos.
+                </p>
+
+                <h5>
+                    📧 tainamarzola37@gmail.com
+                </h5>
+
+                <h5 class="mt-3">
+                    📷 @tainamarzola
+                </h5>
+
+                <a href="mailto:tainamarzola37@gmail.com"
+                   class="btn btn-custom mt-4">
+                    Entrar em contato
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p class="mb-0">
+            © 2026 • Portfólio de Tainá Moreira Carneiro
+        </p>
+
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
